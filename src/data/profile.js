@@ -62,13 +62,13 @@ export const profile = {
   goals: ['Having a good job', 'Having a small business, like a rice business'],
 
   gallery: [
-    { src: 'images/gallery-1.svg', alt: 'Photo 1', caption: 'Photo 1' },
-    { src: 'images/gallery-2.svg', alt: 'Photo 2', caption: 'Photo 2' },
-    { src: 'images/gallery-3.svg', alt: 'Photo 3', caption: 'Photo 3' },
-    { src: 'images/gallery-4.svg', alt: 'Photo 4', caption: 'Photo 4' },
-    { src: 'images/gallery-5.svg', alt: 'Photo 5', caption: 'Photo 5' },
-    { src: 'images/gallery-6.svg', alt: 'Photo 6', caption: 'Photo 6' },
-  ],
+  { src: 'images/Image(1).jpg', alt: 'Photo 1', caption: 'Photo 1' },
+  { src: 'images/Image(2).jpg', alt: 'Photo 2', caption: 'Photo 2' },
+  { src: 'images/Image(3).jpg', alt: 'Photo 3', caption: 'Photo 3' },
+  { src: 'images/Image(4).jpg', alt: 'Photo 4', caption: 'Photo 4' },
+  { src: 'images/Image(5).jpg', alt: 'Photo 5', caption: 'Photo 5' },
+  { src: 'images/Image(6).jpg', alt: 'Photo 6', caption: 'Photo 6' },
+],
 
   contacts: [
     {
